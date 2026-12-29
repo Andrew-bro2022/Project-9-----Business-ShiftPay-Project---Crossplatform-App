@@ -1,8 +1,16 @@
-# ShiftPay
+# ShiftPay · Full-Stack FinTech Case Study
 
-ShiftPay is a cross-platform fintech application developed through a collaboration between **Seneca Polytechnic Applied Research** and **CPOS**. The project explored how restaurants could offer employees more flexible access to earned wages and tips while managing shift schedules and invoices.
+ShiftPay is a cross-platform application for restaurant scheduling and pay-on-demand. The **Seneca Polytechnic Applied Research and CPOS** collaboration explored how restaurants could manage shifts and invoices while giving employees more flexibility to access earned wages and tips. [CPOS official website](https://cpos.com/)
 
-**My role:** Software Developer · **Platforms:** Web, iOS, and Android · **Users:** Restaurant employers and employees
+**Software Developer and Research Assistant (part-time)** · August to October 2024
+
+**Platforms** · Web, iOS, and Android
+
+## My full-stack contributions
+
+- **Cross-platform frontend.** Built Flutter and Dart interfaces for web and mobile and connected client workflows to backend services.
+- **API and data integration.** Integrated REST APIs and MongoDB-backed data flows across the client and backend components.
+- **Payment integration and QA.** Integrated Zum Rails payment functionality and tested application workflows across platforms.
 
 <p align="center">
   <img src="https://github.com/user-attachments/assets/34224110-9843-41ab-acb7-86878192bc8f" alt="ShiftPay application overview" width="72%">
@@ -13,10 +21,6 @@ ShiftPay is a cross-platform fintech application developed through a collaborati
 As more customers paid by card, restaurants had less cash on hand to distribute tips at the end of a shift. CPOS and Seneca Applied Research explored a digital workflow that would let employers manage shifts and invoices and give employees more flexibility over when they received earned pay and tips.
 
 The team built a web application with separate employer and employee experiences, then adapted it for mobile devices. Seneca reported that the app had been tested on phones and that CPOS planned restaurant trials. [Seneca Polytechnic project coverage](https://www.senecapolytechnic.ca/news-and-events/seneca-news/research-aims-to-bring-pay-on-demand-to-restaurant-employees.html)
-
-## My role
-
-I contributed to ShiftPay as a **Software Developer** on the Seneca–CPOS collaboration. My full-stack work included implementing Flutter interfaces, integrating REST APIs and MongoDB-backed data flows, integrating Zum Rails payments, and performing QA testing. The screenshots below show the team's work across the employer and employee apps.
 
 ## Scheduling and payment workflows
 
@@ -95,6 +99,6 @@ Employers and employees used dedicated app experiences. This screen shows the we
   <img src="https://github.com/user-attachments/assets/3ffe8a98-378d-425c-bc34-ff1cc86098df" alt="ShiftPay Android screen 3" width="30%">
 </p>
 
-## Attribution
+## Attribution and rights
 
-ShiftPay was a collaboration between CPOS Inc. and Seneca Polytechnic Applied Research. The screenshots document the project as it appeared during development. Copyright in the original project materials remains with their respective rights holders.
+ShiftPay was developed through a collaboration between CPOS Inc. and Seneca Polytechnic Applied Research. All rights in CPOS-owned ShiftPay software, product materials, and branding remain with CPOS Inc. Rights in other project materials remain with their respective rights holders. The screenshots document the project as it appeared during development. [CPOS official website](https://cpos.com/) · [Seneca project coverage](https://www.senecapolytechnic.ca/news-and-events/seneca-news/research-aims-to-bring-pay-on-demand-to-restaurant-employees.html)
