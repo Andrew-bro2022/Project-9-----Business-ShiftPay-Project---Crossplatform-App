@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="573" viewBox="0 0 1200 573" role="img" aria-labelledby="title desc">
+<title id="title">ShiftPay scheduling and payment workflows</title>
+<desc id="desc">Employee scheduling goes from Flutter through a REST API to the ShiftPay backend. Employer payments go through those same layers and reach Zum Rails for payment processing.</desc>
+<rect x="1" y="1" width="1198" height="571" rx="24" fill="#f8fbfe" stroke="#c7d6e5"/>
+<rect x="25" y="23" width="1150" height="101" rx="15" fill="#132940" stroke="none"/>
+<text x="47" y="62" font-family="Arial, Helvetica, sans-serif" font-size="32" font-weight="700" letter-spacing="0" fill="#fff">ShiftPay · Scheduling and payments</text>
+<text x="48" y="96" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="400" letter-spacing="0" fill="#d3e3f1">How the Flutter app connects to backend services and Zum Rails</text>
+<text x="45" y="161" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" letter-spacing="1.2" fill="#3b546d">FLUTTER CLIENT</text>
+<text x="337" y="161" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" letter-spacing="1.2" fill="#3b546d">REST API</text>
+<text x="629" y="161" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" letter-spacing="1.2" fill="#3b546d">SHIFTPAY BACKEND</text>
+<text x="921" y="161" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" letter-spacing="1.2" fill="#3b546d">PAYMENT PROVIDER</text>
+<rect x="25" y="182" width="1150" height="156" rx="15" fill="#e9f5f1" stroke="#cadeD8"/>
+<text x="45" y="213" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" letter-spacing="1.25" fill="#137466">01   EMPLOYEE SCHEDULING</text>
+<rect x="45" y="225" width="238" height="101" rx="12" fill="#fff" stroke="#c8d7e6"/>
+<rect x="61" y="245" width="4" height="18" rx="2" fill="#137466" stroke="none"/>
+<text x="74" y="261" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="700" letter-spacing="0" fill="#132940">View or swap shifts</text>
+<text x="61" y="290" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" letter-spacing="0" fill="#425c74">Employee views shifts</text>
+<text x="61" y="312" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" letter-spacing="0" fill="#425c74">or requests a swap</text>
+<rect x="337" y="225" width="238" height="101" rx="12" fill="#fff" stroke="#c8d7e6"/>
+<rect x="353" y="245" width="4" height="18" rx="2" fill="#137466" stroke="none"/>
+<text x="366" y="261" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="700" letter-spacing="0" fill="#132940">Scheduling API</text>
+<text x="353" y="290" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" letter-spacing="0" fill="#425c74">Accepts a shift query</text>
+<text x="353" y="312" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" letter-spacing="0" fill="#425c74">or a swap request</text>
+<rect x="629" y="225" width="238" height="101" rx="12" fill="#fff" stroke="#c8d7e6"/>
+<rect x="645" y="245" width="4" height="18" rx="2" fill="#137466" stroke="none"/>
+<text x="658" y="261" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="700" letter-spacing="0" fill="#132940">Scheduling service</text>
+<text x="645" y="290" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" letter-spacing="0" fill="#425c74">Handles shift and swap</text>
+<text x="645" y="312" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" letter-spacing="0" fill="#425c74">data for the request</text>
+<path d="M296 275h29m-7 -7 7 7-7 7" fill="none" stroke="#137466" stroke-width="2.7" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M588 275h29m-7 -7 7 7-7 7" fill="none" stroke="#137466" stroke-width="2.7" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="25" y="353" width="1150" height="156" rx="15" fill="#eaf1fb" stroke="#c8d9ee"/>
+<text x="45" y="384" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" letter-spacing="1.25" fill="#295e9d">02   EMPLOYER PAYMENTS</text>
+<rect x="45" y="396" width="238" height="101" rx="12" fill="#fff" stroke="#c8d7e6"/>
+<rect x="61" y="416" width="4" height="18" rx="2" fill="#295e9d" stroke="none"/>
+<text x="74" y="432" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="700" letter-spacing="0" fill="#132940">Start a payment</text>
+<text x="61" y="461" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" letter-spacing="0" fill="#425c74">Employer requests a wage</text>
+<text x="61" y="483" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" letter-spacing="0" fill="#425c74">or tip payout</text>
+<rect x="337" y="396" width="238" height="101" rx="12" fill="#fff" stroke="#c8d7e6"/>
+<rect x="353" y="416" width="4" height="18" rx="2" fill="#295e9d" stroke="none"/>
+<text x="366" y="432" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="700" letter-spacing="0" fill="#132940">Payment API</text>
+<text x="353" y="461" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" letter-spacing="0" fill="#425c74">Routes the request</text>
+<text x="353" y="483" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" letter-spacing="0" fill="#425c74">to the backend</text>
+<rect x="629" y="396" width="238" height="101" rx="12" fill="#fff" stroke="#c8d7e6"/>
+<rect x="645" y="416" width="4" height="18" rx="2" fill="#295e9d" stroke="none"/>
+<text x="658" y="432" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="700" letter-spacing="0" fill="#132940">Payment service</text>
+<text x="645" y="461" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" letter-spacing="0" fill="#425c74">Connects the backend</text>
+<text x="645" y="483" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" letter-spacing="0" fill="#425c74">to the payment provider</text>
+<rect x="921" y="396" width="238" height="101" rx="12" fill="#183d63" stroke="#183d63"/>
+<rect x="937" y="416" width="4" height="18" rx="2" fill="#81d6c2" stroke="none"/>
+<text x="950" y="432" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="700" letter-spacing="0" fill="#fff">Zum Rails</text>
+<text x="937" y="461" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" letter-spacing="0" fill="#d6e7fb">Receives the request</text>
+<text x="937" y="483" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" letter-spacing="0" fill="#d6e7fb">for payment processing</text>
+<path d="M296 446h29m-7 -7 7 7-7 7" fill="none" stroke="#295e9d" stroke-width="2.7" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M588 446h29m-7 -7 7 7-7 7" fill="none" stroke="#295e9d" stroke-width="2.7" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M880 446h29m-7 -7 7 7-7 7" fill="none" stroke="#295e9d" stroke-width="2.7" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="45" y="547" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="400" letter-spacing="0" fill="#425c74">Conceptual workflow based on the project’s scheduling features and pay-on-demand goals.</text>
+</svg>

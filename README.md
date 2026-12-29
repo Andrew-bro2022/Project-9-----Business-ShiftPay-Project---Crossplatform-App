@@ -16,7 +16,15 @@ The team built a web application with separate employer and employee experiences
 
 ## My role
 
-I contributed to ShiftPay as a **Software Developer** on the Seneca–CPOS collaboration. The screenshots below show the team's work across the employer and employee apps, including workflows for expenses, scheduling, and shift swaps.
+I contributed to ShiftPay as a **Software Developer** on the Seneca–CPOS collaboration. My full-stack work included implementing Flutter interfaces, integrating REST APIs and MongoDB-backed data flows, integrating Zum Rails payments, and performing QA testing. The screenshots below show the team's work across the employer and employee apps.
+
+## Scheduling and payment workflows
+
+ShiftPay supported restaurant scheduling and explored on-demand access to earned wages and tips. The diagram shows how the app, REST APIs, backend services, and payment provider fit into those two workflows.
+
+![ShiftPay workflows. Scheduling runs from the Flutter client through the REST API to the ShiftPay backend. Employer payment requests continue through the backend to Zum Rails.](assets/shiftpay-workflows.svg)
+
+The payment path shows the integration at a high level. Seneca's project coverage describes daily wages and tips as a product goal. [Seneca Polytechnic project coverage](https://www.senecapolytechnic.ca/news-and-events/seneca-news/research-aims-to-bring-pay-on-demand-to-restaurant-employees.html)
 
 ## Application workflows
 
