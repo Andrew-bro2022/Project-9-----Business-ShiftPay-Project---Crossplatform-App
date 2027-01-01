@@ -1,10 +1,20 @@
-# ShiftPay · Full-Stack FinTech Case Study
+# ShiftPay · Restaurant Scheduling and Pay-on-Demand
 
-ShiftPay is a cross-platform application for restaurant scheduling and pay-on-demand. The **Seneca Polytechnic Applied Research and CPOS** collaboration explored how restaurants could manage shifts and invoices while giving employees more flexibility to access earned wages and tips. [CPOS official website](https://cpos.com/)
+**Restaurants needed a way to handle shifts, invoices and cashless tip payouts.** In collaboration with CPOS, Seneca Polytechnic Applied Research built a cross-platform app for employers and employees and explored digital access to earned wages and tips.
 
-**Software Developer and Research Assistant (part-time)** · August to October 2024
+**Andy Yuchi Zheng** · Software Developer and Research Assistant (part-time) · August to October 2024 · Web, iOS and Android
 
-**Platforms** · Web, iOS, and Android
+[My contributions](#my-full-stack-contributions) · [Web workflows](#application-workflows) · [Mobile gallery](#mobile-screenshots) · [Seneca project coverage](https://www.senecapolytechnic.ca/news-and-events/seneca-news/research-aims-to-bring-pay-on-demand-to-restaurant-employees.html)
+
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/34224110-9843-41ab-acb7-86878192bc8f" alt="ShiftPay application overview" width="72%">
+</p>
+
+| Workflow | What the case study shows |
+| --- | --- |
+| Employer | [Manage staff schedules](#employer-shift-scheduling) and [track expenses](#employer-expense-management). |
+| Employee | View scheduled shifts and [request a swap](#employee-shift-swaps). |
+| Pay-on-demand | [Trace the conceptual employer payout request](#scheduling-and-payment-workflows) from Flutter to the Zum Rails integration. |
 
 ## My full-stack contributions
 
@@ -12,30 +22,17 @@ ShiftPay is a cross-platform application for restaurant scheduling and pay-on-de
 - **API and data integration.** Integrated REST APIs and MongoDB-backed data flows across the client and backend components.
 - **Payment integration and QA.** Integrated Zum Rails payment functionality and tested application workflows across platforms.
 
-<p align="center">
-  <img src="https://github.com/user-attachments/assets/34224110-9843-41ab-acb7-86878192bc8f" alt="ShiftPay application overview" width="72%">
-</p>
-
 ## Project background
 
-As more customers paid by card, restaurants had less cash on hand to distribute tips at the end of a shift. CPOS and Seneca Applied Research explored a digital workflow that would let employers manage shifts and invoices and give employees more flexibility over when they received earned pay and tips.
-
-The team built a web application with separate employer and employee experiences, then adapted it for mobile devices. Seneca reported that the app had been tested on phones and that CPOS planned restaurant trials. [Seneca Polytechnic project coverage](https://www.senecapolytechnic.ca/news-and-events/seneca-news/research-aims-to-bring-pay-on-demand-to-restaurant-employees.html)
+As more customers paid by card, restaurants had less cash on hand to distribute tips at the end of a shift. The team built separate employer and employee experiences on the web, then adapted them for mobile. Seneca reported phone testing and described restaurant trials as planned. [Seneca Polytechnic project coverage](https://www.senecapolytechnic.ca/news-and-events/seneca-news/research-aims-to-bring-pay-on-demand-to-restaurant-employees.html)
 
 ## Scheduling and payment workflows
 
-ShiftPay supported restaurant scheduling and explored on-demand access to earned wages and tips. The diagram shows how the app, REST APIs, backend services, and payment provider fit into those two workflows.
-
 ![ShiftPay workflows. Scheduling runs from the Flutter client through the REST API to the ShiftPay backend. Employer payment requests continue through the backend to Zum Rails.](assets/shiftpay-workflows.svg)
 
-The payment path shows the integration at a high level. Seneca's project coverage describes daily wages and tips as a product goal. [Seneca Polytechnic project coverage](https://www.senecapolytechnic.ca/news-and-events/seneca-news/research-aims-to-bring-pay-on-demand-to-restaurant-employees.html)
+Scheduling requests travel from Flutter through a REST API to the ShiftPay backend. The conceptual payment path adds Zum Rails as the provider. Daily wage and tip payouts were a product goal. [Seneca Polytechnic project coverage](https://www.senecapolytechnic.ca/news-and-events/seneca-news/research-aims-to-bring-pay-on-demand-to-restaurant-employees.html)
 
 ## Application workflows
-
-| User | Workflow |
-| --- | --- |
-| Employers | Manage staff schedules and track expenses and invoices. The project also explored daily wage and tip payouts. |
-| Employees | View scheduled shifts and request shift swaps. The pay-on-demand concept focused on giving employees more flexibility over when they could access earned pay. |
 
 ### Web sign-up and login
 
